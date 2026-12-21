@@ -6,7 +6,7 @@ import org.springframework.web.bind.annotation.GetMapping;
 public class HomeController {
     @GetMapping("/")
     public String home() {
-        return "<h1>🚀 Hello Terna!</h1><p>Application successfully deployed via Docker & Cloudflare Tunnel.</p>";
+        return "<h1>🚀 Hello Docker !</h1><p>Application successfully deployed via Docker & Cloudflare Tunnel.</p>";
 
     }
 
